@@ -75,6 +75,28 @@ git commit -m "Commit message - a text describing the new commit"
 git log
 ```
 
+Пример вывода команды:
+
+```git
+commit 12e46ef16e9fd7500d28ce1580ea5578779d75a7
+Author: kalaider <a.kalaider@yandex.ru>
+Date:   Wed Mar 8 17:37:09 2017 +0300
+
+    Readme added
+
+commit 20b976e66a2e2e724760c68a94338e31b6939d24
+Author: kalaider <a.kalaider@yandex.ru>
+Date:   Wed Mar 8 16:32:51 2017 +0300
+
+    ATmega8A component added
+
+commit f284766b0eda5473238139809f2dda8f030cec8a
+Author: kalaider <a.kalaider@yandex.ru>
+Date:   Wed Mar 8 15:38:08 2017 +0300
+
+    Initial
+```
+
 Коммиты идентифицируются своими хэшами (большими шестнадцатеричными числами).
 
 ### Внесение изменений в удаленном репозитории
@@ -102,6 +124,12 @@ git reset --hard <начало хэша коммита, имя тега, наз�
 ```
 
 Теперь репозиторий находится ровно в том состоянии, в котором он был на момент цели отката.
+
+Пример отката к коммиту `Initial`:
+
+```sh
+git reset --hard f28476
+```
 
 ### Работа с ветками
 
