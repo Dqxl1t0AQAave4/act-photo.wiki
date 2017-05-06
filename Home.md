@@ -16,7 +16,7 @@
 - Разводчик `Layout 5.5`
 - Среда разработки `IAR Embedded Workbench for Atmel AVR 5.50.1` со встроенным компилятором
 
-[[img/maket.jpg]]
+[[img/maket.JPG]]
 
 *Иллюстрации макета*
 
