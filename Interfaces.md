@@ -110,7 +110,7 @@ void main()
 {
     usart_init();
     
-    __enable_interrupts();
+    __enable_interrupt();
     
     // TODO: body here
 }
